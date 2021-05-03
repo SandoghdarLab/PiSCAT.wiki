@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://owncloud.gwdg.de/index.php/s/ekEk154t7wXIS9W/download?raw=true" />
+  <img src="https://owncloud.gwdg.de/index.php/s/awhCw4zdF1p4UwU/download?raw=true" />
 </p>
 
 iSCAT microscopy was introduced about two decades ago ([1](https://link.aps.org/doi/10.1103/PhysRevLett.93.037401)) and demonstrated to be the method of choice for label-free imaging and tracking of matter at nanometric scale ([2](https://doi.org/10.1021/acs.nanolett.9b01822)), with a wide range of applications such as detection of gold nanoparticles, single dye molecules, viruses, and small proteins ([3](https://en.wikipedia.org/wiki/Interferometric_scattering_microscopy)).
